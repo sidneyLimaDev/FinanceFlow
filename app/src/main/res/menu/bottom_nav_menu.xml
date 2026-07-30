@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/statementFragment"
+        android:icon="@drawable/ic_account_balance"
+        android:title="@string/statement" />
+    <item
+        android:id="@+id/transactionFormFragment"
+        android:icon="@drawable/ic_add_circle"
+        android:title="Novo" />
+</menu>

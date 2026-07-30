@@ -1,0 +1,47 @@
+<resources>
+    <string name="app_name">FinanceFlow</string>
+    <string name="new_transaction">Novo Lançamento</string>
+    <string name="edit_transaction">Editar Lançamento</string>
+    <string name="description">Descrição</string>
+    <string name="amount">Valor</string>
+    <string name="date">Data</string>
+    <string name="transaction_type">Tipo de Lançamento</string>
+    <string name="income">Receita</string>
+    <string name="expense">Despesa</string>
+    <string name="save">Salvar Lançamento</string>
+    <string name="save_changes">Salvar alterações</string>
+    <string name="view_statement">Ver Lançamentos</string>
+    <string name="statement">Extrato</string>
+    <string name="total_balance">Saldo atual</string>
+    <string name="total_income">Receitas</string>
+    <string name="total_expense">Despesas</string>
+    <string name="no_transactions">Nenhum lançamento cadastrado</string>
+    <string name="add_transaction">Cadastrar Lançamento</string>
+    <string name="success_save">Lançamento salvo com sucesso</string>
+    <string name="delete_confirmation">Excluir lançamento?</string>
+    <string name="delete">Excluir</string>
+    <string name="cancel">Cancelar</string>
+    <string name="error_empty_description">Informe uma descrição</string>
+    <string name="error_invalid_amount">Informe um valor maior que zero</string>
+    <string name="error_generic">Ocorreu um erro. Tente novamente.</string>
+
+    <string name="new_transaction_subtitle">Registre uma receita ou despesa</string>
+    <string name="edit_transaction_subtitle">Altere os dados do seu lançamento</string>
+    <string name="amount_label">Valor do lançamento</string>
+    <string name="currency_symbol">R$</string>
+    <string name="amount_hint">0,00</string>
+    <string name="description_hint">Ex: Mercado, Aluguel...</string>
+    <string name="date_label">Data do lançamento</string>
+    <string name="income_format">+ %s</string>
+    <string name="expense_format">− %s</string>
+    <string name="my_statement">Meu extrato</string>
+    <string name="transactions_title">Lançamentos</string>
+    <string name="transactions_subtitle">Histórico de receitas e despesas</string>
+    <string name="date_type_format">%1$s • %2$s</string>
+    <string name="delete_transaction">Excluir lançamento</string>
+    <string name="delete_message_format">O lançamento %1$s será removido permanentemente de sua conta e não poderá ser recuperado.</string>
+    <string name="success_title">Sucesso!</string>
+    <string name="success_message">Seu lançamento foi registrado corretamente no sistema.</string>
+    <string name="success_edit_message">Seu lançamento foi atualizado corretamente no sistema.</string>
+    <string name="understood">Entendido</string>
+</resources>

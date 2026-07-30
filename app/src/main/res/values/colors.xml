@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="primary">#00375e</color>
+    <color name="onPrimary">#ffffff</color>
+    <color name="primaryContainer">#1f4e78</color>
+    <color name="onPrimaryContainer">#95bff0</color>
+
+    <color name="secondary">#006d30</color>
+    <color name="onSecondary">#ffffff</color>
+    <color name="secondaryContainer">#92f5a4</color>
+    <color name="onSecondaryContainer">#007233</color>
+
+    <color name="tertiary">#710006</color>
+    <color name="onTertiary">#ffffff</color>
+    <color name="tertiaryContainer">#9c000d</color>
+    <color name="onTertiaryContainer">#ffa49a</color>
+
+    <color name="error">#ba1a1a</color>
+    <color name="onError">#ffffff</color>
+    <color name="errorContainer">#ffdad6</color>
+    <color name="onErrorContainer">#93000a</color>
+
+    <color name="background">#f8f9ff</color>
+    <color name="onBackground">#121c2a</color>
+    <color name="surface">#f8f9ff</color>
+    <color name="onSurface">#121c2a</color>
+    <color name="surfaceVariant">#d9e3f6</color>
+    <color name="onSurfaceVariant">#42474e</color>
+    <color name="outline">#72777f</color>
+    <color name="outlineVariant">#c2c7cf</color>
+    <color name="white">#ffffff</color>
+
+    <color name="income_color">#006d30</color>
+    <color name="expense_color">#710006</color>
+    <color name="income_container">#92f5a4</color>
+    <color name="expense_container">#ffdad6</color>
+</resources>
